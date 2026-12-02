@@ -1,5 +1,5 @@
 import { cn } from '@/lib/cn';
-import { columnLetter, fieldsByColumn, labelOf } from '@/features/import/fields';
+import { columnLetter, fieldsByColumn, labelOf } from '@/features/import/lib/fields';
 import type { FieldKey, Mapping, Preview } from '@/features/import/types';
 import type { ReactElement } from 'react';
 

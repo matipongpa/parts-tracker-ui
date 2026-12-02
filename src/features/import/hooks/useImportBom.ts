@@ -1,6 +1,6 @@
 import { useMutation, useQueryClient } from '@tanstack/react-query';
 
-import { importBom } from '@/features/import/api';
+import { importBom } from '@/features/import/api/api';
 import type { ImportRequest, ImportResult } from '@/features/import/types';
 import type { QueryClient, UseMutationResult } from '@tanstack/react-query';
 

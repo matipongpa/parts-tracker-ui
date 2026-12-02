@@ -1,6 +1,6 @@
 import { useQuery } from '@tanstack/react-query';
 
-import { previewBom } from '@/features/import/api';
+import { previewBom } from '@/features/import/api/api';
 import type { Preview, PreviewRequest } from '@/features/import/types';
 import type { Query, UseQueryResult } from '@tanstack/react-query';
 

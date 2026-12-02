@@ -1,7 +1,7 @@
 import { request } from '@/lib/api/client';
 import { ApiError } from '@/lib/api/errors';
 import { isRecord } from '@/lib/api/guards';
-import { FIELD_DEFS } from '@/features/import/fields';
+import { FIELD_DEFS } from '@/features/import/lib/fields';
 import { ACCEPTED_EXTENSIONS, MAX_UPLOAD_BYTES } from '@/features/import/types';
 import type {
   Confidence,

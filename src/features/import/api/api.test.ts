@@ -1,7 +1,7 @@
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 
-import { importBom, previewBom, toPreview, validateFile } from '@/features/import/api';
-import { columnSource } from '@/features/import/fields';
+import { importBom, previewBom, toPreview, validateFile } from '@/features/import/api/api';
+import { columnSource } from '@/features/import/lib/fields';
 import { setAccessToken } from '@/lib/api/session';
 import { installApiMock, jsonResponse } from '@/test/apiMock';
 import { incompletePreview } from '@/test/bomFixtures';

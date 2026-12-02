@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import { cellSource, columnLetter, columnSource, fieldsByColumn, formatCellRef, parseCellRef, pruneIncomplete, textSource, withSource } from '@/features/import/fields';
+import { cellSource, columnLetter, columnSource, fieldsByColumn, formatCellRef, parseCellRef, pruneIncomplete, textSource, withSource } from '@/features/import/lib/fields';
 import type { Mapping } from '@/features/import/types';
 
 describe('columnLetter', (): void => {

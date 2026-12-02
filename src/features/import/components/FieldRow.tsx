@@ -1,8 +1,8 @@
 import { useId, useState } from 'react';
 
-import { cellSource, columnLetter, columnSource, formatCellRef, parseCellRef, textSource } from '@/features/import/fields';
+import { cellSource, columnLetter, columnSource, formatCellRef, parseCellRef, textSource } from '@/features/import/lib/fields';
 import { cn } from '@/lib/cn';
-import type { FieldDef } from '@/features/import/fields';
+import type { FieldDef } from '@/features/import/lib/fields';
 import type { Confidence, FieldSource, Preview } from '@/features/import/types';
 import type { ChangeEvent, ReactElement } from 'react';
 

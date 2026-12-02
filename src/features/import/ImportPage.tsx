@@ -4,18 +4,18 @@ import { Link } from 'react-router-dom';
 
 import { Button } from '@/components/ui/Button';
 import { Skeleton } from '@/components/ui/Skeleton';
-import { validateFile } from '@/features/import/api';
-import { FieldRow } from '@/features/import/FieldRow';
-import { FIELD_DEFS, labelOf, pruneIncomplete, withSource } from '@/features/import/fields';
-import { PreviewTable } from '@/features/import/PreviewTable';
+import { validateFile } from '@/features/import/api/api';
+import { FieldRow } from '@/features/import/components/FieldRow';
+import { FIELD_DEFS, labelOf, pruneIncomplete, withSource } from '@/features/import/lib/fields';
+import { PreviewTable } from '@/features/import/components/PreviewTable';
 import { ACCEPTED_EXTENSIONS } from '@/features/import/types';
-import { useImportBom } from '@/features/import/useImportBom';
-import { usePreviewBom } from '@/features/import/usePreviewBom';
+import { useImportBom } from '@/features/import/hooks/useImportBom';
+import { usePreviewBom } from '@/features/import/hooks/usePreviewBom';
 import { useDebounce } from '@/hooks/useDebounce';
 import { ApiError } from '@/lib/api/errors';
-import type { FieldDef } from '@/features/import/fields';
+import type { FieldDef } from '@/features/import/lib/fields';
 import type { FieldKey, FieldSource, ImportResult, Mapping, Preview, PreviewRequest } from '@/features/import/types';
-import type { ImportVariables } from '@/features/import/useImportBom';
+import type { ImportVariables } from '@/features/import/hooks/useImportBom';
 import type { UseMutationResult, UseQueryResult } from '@tanstack/react-query';
 import type { ChangeEvent, FormEvent, ReactElement, RefObject } from 'react';
 
