@@ -3,11 +3,11 @@ import { AlertCircle, Loader2, RefreshCw } from 'lucide-react';
 import { useSearchParams } from 'react-router-dom';
 
 import { Button } from '@/components/ui/Button';
-import { Pagination } from '@/features/parts/Pagination';
-import { PartsFilters } from '@/features/parts/PartsFilters';
-import { PartsTable } from '@/features/parts/PartsTable';
-import { EMPTY_FILTERS, countActiveFilters, parseQuery, resolveEffectiveQuery, toSearchParams } from '@/features/parts/searchParams';
-import { usePartsSearch } from '@/features/parts/usePartsSearch';
+import { Pagination } from '@/features/parts/components/Pagination';
+import { PartsFilters } from '@/features/parts/components/PartsFilters';
+import { PartsTable } from '@/features/parts/components/PartsTable';
+import { EMPTY_FILTERS, countActiveFilters, parseQuery, resolveEffectiveQuery, toSearchParams } from '@/features/parts/lib/searchParams';
+import { usePartsSearch } from '@/features/parts/hooks/usePartsSearch';
 import { useDebounce } from '@/hooks/useDebounce';
 import type { PartFilters, PartsQuery, PartsResult } from '@/features/parts/types';
 import type { UseQueryResult } from '@tanstack/react-query';

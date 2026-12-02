@@ -1,4 +1,4 @@
-import type { Part } from '@/features/parts/types';
+import type { Part } from '@/features/parts';
 
 /** The backend rejects questions outside 1-1000 characters (counted as Unicode code points). */
 export const MAX_QUESTION_LENGTH: number = 1000;

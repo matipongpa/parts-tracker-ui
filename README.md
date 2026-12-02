@@ -33,19 +33,40 @@ The dev server is pinned to port **4200** (`strictPort`) because the backend's C
 
 ## Structure
 
-Organised by feature: everything for a feature (API calls, types, hooks, components, tests) lives in its folder. `lib/` and `components/` are shared and must not import from `features/`.
+Organised by feature: everything for a feature (API calls, types, hooks, components, tests) lives in its folder.
 
 ```
 src/
+  main.tsx             bootstrap: QueryClient, router, mount
+  app/                 composition root: App (providers + routes), AppShell (header, Ask AI toggle, theme toggle, log out)
+  features/auth/       AuthContext (session restore), ProtectedRoute, LoginPage, RegisterPage
+  features/parts/      PartsPage: search table, filters (URL <-> filters), pagination
+  features/import/     ImportPage: BOM preview, column mapping, import
+  features/assistant/  AskPanel (right-hand overlay) with AskForm, HistoryEntryView, HistoryList
   components/ui/       Button, TextField, Skeleton: small, token-driven primitives
-  components/layout/   AppShell (header, Ask AI toggle, theme toggle, log out)
-  features/auth/       api, types, AuthContext (session restore), ProtectedRoute, LoginPage, RegisterPage
-  features/parts/      api, types, usePartsSearch, searchParams (URL <-> filters), PartsPage, table, pagination
-  features/assistant/  AskPanel (right-hand overlay) with AskForm (new question), HistoryEntryView (saved answer), HistoryList, api, useAssistantHistory
   lib/api/             fetch client with silent token refresh, in-memory session, typed errors, runtime guards
   hooks/               useDebounce, useTheme
   index.css            design tokens (light/dark) mapped into Tailwind
 ```
+
+Inside a feature, the top-level pieces (pages, providers, panels), `types.ts` and `index.ts` sit at the feature root, and the rest is grouped by role (a folder exists only when it has files):
+
+```
+features/parts/
+  index.ts       public API: the only file other code may import from
+  PartsPage.tsx  top-level page mounted by app/App.tsx
+  types.ts
+  api/           backend calls and DTO -> domain mapping
+  hooks/         TanStack Query hooks wrapping api/
+  components/    presentational pieces used by the page
+  lib/           pure functions, no React
+```
+
+Tests sit next to the file they test. Import rules, enforced by ESLint (`no-restricted-imports` in `eslint.config.js`):
+
+- Another feature is imported only through its `index.ts` (`@/features/parts`), never `@/features/parts/components/...`.
+- `components/`, `hooks/` and `lib/` are shared and must not import from `features/` or `app/`.
+- Nothing imports from `app/`.
 
 ## Behaviour worth knowing
 

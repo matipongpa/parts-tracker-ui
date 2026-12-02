@@ -1,6 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, useSyncExternalStore } from 'react';
 
-import { login as loginRequest, logout as logoutRequest } from '@/features/auth/api';
+import { login as loginRequest, logout as logoutRequest } from '@/features/auth/api/api';
 import { clearSession, getAccessToken, refreshAccessToken, setAccessToken, subscribeToken } from '@/lib/api/session';
 import type { LoginCredentials, LoginResponse } from '@/features/auth/types';
 import type { ReactElement, ReactNode } from 'react';

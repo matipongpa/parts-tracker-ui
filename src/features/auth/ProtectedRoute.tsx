@@ -1,7 +1,7 @@
 import { Navigate, Outlet, useLocation } from 'react-router-dom';
 
 import { useAuth } from '@/features/auth/AuthContext';
-import { SessionLoading } from '@/features/auth/SessionLoading';
+import { SessionLoading } from '@/features/auth/components/SessionLoading';
 import type { Location } from 'react-router-dom';
 import type { ReactElement } from 'react';
 
