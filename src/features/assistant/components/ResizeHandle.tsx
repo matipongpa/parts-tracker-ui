@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react';
 
-import { MIN_WIDTH, maxWidth } from '@/features/assistant/useAskWidth';
+import { MIN_WIDTH, maxWidth } from '@/features/assistant/hooks/useAskWidth';
 import { cn } from '@/lib/cn';
 import type { KeyboardEvent, PointerEvent, ReactElement, RefObject } from 'react';
 

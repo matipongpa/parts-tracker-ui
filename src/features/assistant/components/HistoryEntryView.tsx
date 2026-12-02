@@ -1,8 +1,8 @@
 import { AlertCircle, Plus } from 'lucide-react';
 
 import { Skeleton } from '@/components/ui/Skeleton';
-import { AnswerView } from '@/features/assistant/AnswerView';
-import { useHistoryEntry } from '@/features/assistant/useAssistantHistory';
+import { AnswerView } from '@/features/assistant/components/AnswerView';
+import { useHistoryEntry } from '@/features/assistant/hooks/useAssistantHistory';
 import { ApiError } from '@/lib/api/errors';
 import type { HistoryEntry } from '@/features/assistant/types';
 import type { UseQueryResult } from '@tanstack/react-query';

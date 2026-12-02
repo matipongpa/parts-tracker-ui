@@ -2,11 +2,11 @@ import { useEffect, useRef, useState } from 'react';
 import { History, Maximize2, Minimize2, Plus, Sparkles, X } from 'lucide-react';
 
 import { Button } from '@/components/ui/Button';
-import { AskForm } from '@/features/assistant/AskForm';
-import { HistoryEntryView } from '@/features/assistant/HistoryEntryView';
-import { HistoryList } from '@/features/assistant/HistoryList';
-import { ResizeHandle } from '@/features/assistant/ResizeHandle';
-import { DEFAULT_WIDTH, WIDE_WIDTH, useAskWidth } from '@/features/assistant/useAskWidth';
+import { AskForm } from '@/features/assistant/components/AskForm';
+import { HistoryEntryView } from '@/features/assistant/components/HistoryEntryView';
+import { HistoryList } from '@/features/assistant/components/HistoryList';
+import { ResizeHandle } from '@/features/assistant/components/ResizeHandle';
+import { DEFAULT_WIDTH, WIDE_WIDTH, useAskWidth } from '@/features/assistant/hooks/useAskWidth';
 import { cn } from '@/lib/cn';
 import type { CSSProperties, ReactElement, RefObject } from 'react';
 

@@ -3,9 +3,9 @@ import { AlertCircle, Loader2, Sparkles } from 'lucide-react';
 
 import { Button } from '@/components/ui/Button';
 import { TextArea } from '@/components/ui/TextArea';
-import { AnswerView } from '@/features/assistant/AnswerView';
+import { AnswerView } from '@/features/assistant/components/AnswerView';
 import { MAX_QUESTION_LENGTH } from '@/features/assistant/types';
-import { useAskAssistant } from '@/features/assistant/useAssistantHistory';
+import { useAskAssistant } from '@/features/assistant/hooks/useAssistantHistory';
 import { ApiError } from '@/lib/api/errors';
 import type { HistoryEntry } from '@/features/assistant/types';
 import type { UseMutationResult } from '@tanstack/react-query';

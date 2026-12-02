@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 
-import { askAssistant, deleteHistoryEntry, fetchHistory, fetchHistoryEntry } from '@/features/assistant/api';
+import { askAssistant, deleteHistoryEntry, fetchHistory, fetchHistoryEntry } from '@/features/assistant/api/api';
 import { ApiError } from '@/lib/api/errors';
 import { setAccessToken } from '@/lib/api/session';
 import { installApiMock, jsonResponse } from '@/test/apiMock';

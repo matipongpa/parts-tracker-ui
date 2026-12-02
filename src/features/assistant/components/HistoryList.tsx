@@ -2,8 +2,8 @@ import { useState } from 'react';
 import { Trash2 } from 'lucide-react';
 
 import { Skeleton } from '@/components/ui/Skeleton';
-import { formatAskedAt } from '@/features/assistant/formatDate';
-import { useDeleteHistoryEntry, useHistoryList } from '@/features/assistant/useAssistantHistory';
+import { formatAskedAt } from '@/features/assistant/lib/formatDate';
+import { useDeleteHistoryEntry, useHistoryList } from '@/features/assistant/hooks/useAssistantHistory';
 import { cn } from '@/lib/cn';
 import type { HistoryItem } from '@/features/assistant/types';
 import type { UseMutationResult, UseQueryResult } from '@tanstack/react-query';

@@ -1,6 +1,6 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 
-import { askAssistant, deleteHistoryEntry, fetchHistory, fetchHistoryEntry } from '@/features/assistant/api';
+import { askAssistant, deleteHistoryEntry, fetchHistory, fetchHistoryEntry } from '@/features/assistant/api/api';
 import type { HistoryEntry, HistoryItem } from '@/features/assistant/types';
 import type { QueryClient, UseMutationResult, UseQueryResult } from '@tanstack/react-query';
 
