@@ -1,7 +1,7 @@
 import { AlertCircle } from 'lucide-react';
 
 import { formatAskedAt } from '@/features/assistant/lib/formatDate';
-import { PartsTable } from '@/features/parts/components/PartsTable';
+import { PartsTable } from '@/features/parts';
 import type { HistoryEntry } from '@/features/assistant/types';
 import type { ReactElement } from 'react';
 

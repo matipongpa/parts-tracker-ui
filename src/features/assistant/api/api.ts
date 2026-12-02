@@ -1,9 +1,9 @@
-import { toPart } from '@/features/parts/api/api';
+import { toPart } from '@/features/parts';
 import { request } from '@/lib/api/client';
 import { ApiError } from '@/lib/api/errors';
 import { isRecord } from '@/lib/api/guards';
 import type { HistoryEntry, HistoryItem } from '@/features/assistant/types';
-import type { Part } from '@/features/parts/types';
+import type { Part } from '@/features/parts';
 
 function isString(value: unknown): value is string {
   return typeof value === 'string';

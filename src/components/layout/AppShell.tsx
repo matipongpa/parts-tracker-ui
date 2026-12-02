@@ -3,8 +3,8 @@ import { CircuitBoard, List, LogOut, Moon, Sparkles, Sun, Upload } from 'lucide-
 import { NavLink, Outlet } from 'react-router-dom';
 
 import { Button } from '@/components/ui/Button';
-import { ASK_PANEL_ID, AskPanel } from '@/features/assistant/AskPanel';
-import { useAuth } from '@/features/auth/AuthContext';
+import { ASK_PANEL_ID, AskPanel } from '@/features/assistant';
+import { useAuth } from '@/features/auth';
 import { useTheme } from '@/hooks/useTheme';
 import { ApiError } from '@/lib/api/errors';
 import { cn } from '@/lib/cn';
