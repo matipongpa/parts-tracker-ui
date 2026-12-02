@@ -1,11 +1,8 @@
 import { QueryClientProvider } from '@tanstack/react-query';
 import { Navigate, Route, Routes } from 'react-router-dom';
 
-import { AppShell } from '@/components/layout/AppShell';
-import { AuthProvider } from '@/features/auth';
-import { LoginPage } from '@/features/auth';
-import { ProtectedRoute } from '@/features/auth';
-import { RegisterPage } from '@/features/auth';
+import { AppShell } from '@/app/AppShell';
+import { AuthProvider, LoginPage, ProtectedRoute, RegisterPage } from '@/features/auth';
 import { ImportPage } from '@/features/import';
 import { PartsPage } from '@/features/parts';
 import type { QueryClient } from '@tanstack/react-query';
