@@ -4,9 +4,9 @@ import { Link, Navigate, useNavigate } from 'react-router-dom';
 
 import { Button } from '@/components/ui/Button';
 import { TextField } from '@/components/ui/TextField';
-import { AuthLayout } from '@/features/auth/AuthLayout';
-import { SessionLoading } from '@/features/auth/SessionLoading';
-import { register } from '@/features/auth/api';
+import { AuthLayout } from '@/features/auth/components/AuthLayout';
+import { SessionLoading } from '@/features/auth/components/SessionLoading';
+import { register } from '@/features/auth/api/api';
 import { useAuth } from '@/features/auth/AuthContext';
 import { ApiError } from '@/lib/api/errors';
 import type { NavigateFunction } from 'react-router-dom';
