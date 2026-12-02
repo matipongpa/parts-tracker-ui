@@ -1,4 +1,4 @@
-import { toPart } from '@/features/parts/api';
+import { toPart } from '@/features/parts/api/api';
 import { request } from '@/lib/api/client';
 import { ApiError } from '@/lib/api/errors';
 import { isRecord } from '@/lib/api/guards';

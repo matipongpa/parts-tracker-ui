@@ -7,7 +7,7 @@ import {
   parseQuery,
   resolveEffectiveQuery,
   toSearchParams,
-} from '@/features/parts/searchParams';
+} from '@/features/parts/lib/searchParams';
 import type { PartsQuery } from '@/features/parts/types';
 
 const BASE: PartsQuery = { ...EMPTY_FILTERS, page: 0, pageSize: DEFAULT_PAGE_SIZE };

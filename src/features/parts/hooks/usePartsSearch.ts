@@ -1,6 +1,6 @@
 import { keepPreviousData, useQuery } from '@tanstack/react-query';
 
-import { fetchParts } from '@/features/parts/api';
+import { fetchParts } from '@/features/parts/api/api';
 import type { PartsQuery, PartsResult } from '@/features/parts/types';
 import type { UseQueryResult } from '@tanstack/react-query';
 

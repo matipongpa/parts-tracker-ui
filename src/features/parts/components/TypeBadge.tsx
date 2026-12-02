@@ -1,5 +1,5 @@
-import { typeTone } from '@/features/parts/typeTone';
-import type { TypeTone } from '@/features/parts/typeTone';
+import { typeTone } from '@/features/parts/lib/typeTone';
+import type { TypeTone } from '@/features/parts/lib/typeTone';
 import type { ReactElement } from 'react';
 
 // Full class names (not interpolated) so Tailwind can see and generate them.

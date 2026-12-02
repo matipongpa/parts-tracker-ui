@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
-import { typeTone } from '@/features/parts/typeTone';
-import type { TypeTone } from '@/features/parts/typeTone';
+import { typeTone } from '@/features/parts/lib/typeTone';
+import type { TypeTone } from '@/features/parts/lib/typeTone';
 
 describe('typeTone', (): void => {
   it.each<[string, TypeTone]>([

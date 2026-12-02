@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
-import { buildPartsParams, fetchParts } from '@/features/parts/api';
+import { buildPartsParams, fetchParts } from '@/features/parts/api/api';
 import { ApiError } from '@/lib/api/errors';
 import { setAccessToken } from '@/lib/api/session';
 import type { PartsQuery, PartsResult } from '@/features/parts/types';

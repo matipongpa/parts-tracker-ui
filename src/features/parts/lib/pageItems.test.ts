@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
-import { getPageItems } from '@/features/parts/pageItems';
-import type { PageItem } from '@/features/parts/pageItems';
+import { getPageItems } from '@/features/parts/lib/pageItems';
+import type { PageItem } from '@/features/parts/lib/pageItems';
 
 describe('getPageItems', (): void => {
   it('shows every page when there are few', (): void => {

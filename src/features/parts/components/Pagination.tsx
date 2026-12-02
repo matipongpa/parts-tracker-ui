@@ -1,9 +1,9 @@
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 
-import { getPageItems } from '@/features/parts/pageItems';
-import { PAGE_SIZES } from '@/features/parts/searchParams';
+import { getPageItems } from '@/features/parts/lib/pageItems';
+import { PAGE_SIZES } from '@/features/parts/lib/searchParams';
 import { cn } from '@/lib/cn';
-import type { PageItem } from '@/features/parts/pageItems';
+import type { PageItem } from '@/features/parts/lib/pageItems';
 import type { ChangeEvent, ReactElement } from 'react';
 
 interface PaginationProps {

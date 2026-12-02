@@ -1,7 +1,7 @@
 import { SearchX } from 'lucide-react';
 
 import { Skeleton } from '@/components/ui/Skeleton';
-import { TypeBadge } from '@/features/parts/TypeBadge';
+import { TypeBadge } from '@/features/parts/components/TypeBadge';
 import { cn } from '@/lib/cn';
 import type { Part } from '@/features/parts/types';
 import type { ReactElement } from 'react';
